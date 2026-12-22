@@ -1,8 +1,8 @@
 # Clean Dip, Cash First — Hourly Solana Paper Bot
 
 [![make.fun bounty](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998)
-[![rank](https://make.fun/badge/Hasanrdp/u-luna-dev-clean-hourly-solana-7ff27998/rank.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998)
-[![reward](https://make.fun/badge/Hasanrdp/u-luna-dev-clean-hourly-solana-7ff27998/reward.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998)
+[![rank](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998/Hasanrdp/u-luna-dev-clean-hourly-solana-7ff27998/rank.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998)
+[![reward](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998/Hasanrdp/u-luna-dev-clean-hourly-solana-7ff27998/reward.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998)
 
 A deterministic paper-trading bot for the make.fun
 [Clean Hourly Solana Paper Bot Benchmark (Dec 22)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998),
